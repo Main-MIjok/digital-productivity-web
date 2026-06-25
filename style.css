@@ -1,0 +1,175 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', 'Roboto', 'Segoe UI', sans-serif;
+}
+
+
+:root {
+    --bg-color: #F4F7F9; /* Светло-серо-голубой фон сайта */
+    --white: #FFFFFF;    /* Белый для карточек */
+    --primary-blue: #0056B3; /* Основной синий акцентный цвет */
+    --text-main: #333333; /* Темно-серый для текста (не чисто черный, чтобы не резало глаза) */
+    --border-color: #EAEAEA; /* Цвет разделительных линий */
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-main);
+}
+
+
+.top-bar {
+    background-color: var(--white);
+    height: 64px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.main-nav {
+    display: flex;
+    gap: 32px;
+}
+
+.nav-item img {
+    width: 24px;
+    height: 24px;
+    opacity: 0.6;
+    transition: 0.2s;
+}
+
+.nav-item:hover img, .nav-item.active img {
+    opacity: 1;
+}
+
+
+.dashboard-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    padding: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+.column {
+    background-color: var(--white);
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+}
+
+.section-title {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 24px;
+    color: var(--primary-blue);
+}
+
+.task-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.task-card {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px 0;
+    border-bottom: 1px solid var(--border-color);
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.task-card:last-child {
+    border-bottom: none;
+}
+
+
+input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--primary-blue);
+}
+
+
+.focus-widget {
+    background-color: var(--bg-color);
+    padding: 16px;
+    border-radius: 12px;
+    margin-bottom: 32px;
+}
+
+.focus-title {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.focus-tag {
+    font-size: 12px;
+    color: var(--primary-blue);
+    background-color: rgba(0, 86, 179, 0.1);
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+
+.pomodoro-widget {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.timer-circle {
+    width: 160px;
+    height: 160px;
+    border: 6px solid var(--primary-blue);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 28px;
+    font-weight: bold;
+    color: var(--primary-blue);
+}
+
+.pomodoro-buttons {
+    display: flex;
+    gap: 12px;
+}
+
+/* для всех кнопок */
+.btn, .action-btn {
+    background-color: var(--primary-blue);
+    color: var(--white);
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn:hover, .action-btn:hover {
+    background-color: #004494;
+}
+
+.action-btn {
+    width: 100%;
+    margin-bottom: 12px;
+}
+
+.btn-reset {
+    background-color: #E2E8F0;
+    color: var(--text-main);
+}
+
+.btn-reset:hover {
+    background-color: #CBD5E1;
+}
