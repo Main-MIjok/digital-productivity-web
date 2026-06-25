@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Цифровая продуктивность - Профиль</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top-bar">
+    <nav class="main-nav">
+        <a href="index.html" class="nav-item"><img src="assets/material-symbols_dashboard-rounded.svg" alt="Дашборд"></a>
+        <a href="kanban.html" class="nav-item"><img src="assets/mi_board.svg" alt="Доска задач"></a>
+        <a href="calendar.html" class="nav-item"><img src="assets/mdi_calendar.svg" alt="Календарь"></a>
+        <a href="analytics.html" class="nav-item"><img src="assets/mdi_chart-line.svg" alt="Статистика"></a>
+    </nav>
+    <div class="profile-nav">
+        <a href="profile.html" class="nav-item active"><img src="assets/iconamoon_profile-fill.svg" alt="Профиль"></a>
+    </div>
+</header>
+
+<main class="profile-container">
+
+    <section class="profile-header">
+        <div class="avatar-placeholder">Пользователь</div>
+        <h1 class="profile-name">Словесный Михаил</h1>
+        <p class="profile-email">mos9@tpu.ru</p>
+    </section>
+
+    <section class="settings-card">
+        <h2 class="settings-title">Настройки приложения</h2>
+
+        <div class="setting-item">
+            <div class="setting-info">
+                <span class="setting-name">Интеграция календаря</span>
+                <span class="setting-desc">Синхронизация с Google Calendar</span>
+            </div>
+            <label class="toggle-switch">
+                <input type="checkbox" checked>
+                <span class="slider"></span>
+            </label>
+        </div>
+
+        <div class="setting-item">
+            <div class="setting-info">
+                <span class="setting-name">Тёмная тема</span>
+                <span class="setting-desc">Изменить оформление интерфейса</span>
+            </div>
+            <label class="toggle-switch">
+                <input type="checkbox">
+                <span class="slider"></span>
+            </label>
+        </div>
+
+        <div class="setting-item">
+            <div class="setting-info">
+                <span class="setting-name">Начинать неделю с Вс</span>
+                <span class="setting-desc">Американский формат календаря</span>
+            </div>
+            <label class="toggle-switch">
+                <input type="checkbox">
+                <span class="slider"></span>
+            </label>
+        </div>
+
+        <button class="btn btn-logout">Выйти из аккаунта</button>
+    </section>
+
+</main>
+
+</body>
+</html>

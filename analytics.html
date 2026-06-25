@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Цифровая продуктивность - Статистика</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top-bar">
+    <nav class="main-nav">
+        <a href="index.html" class="nav-item"><img src="assets/material-symbols_dashboard-rounded.svg" alt="Дашборд"></a>
+        <a href="kanban.html" class="nav-item"><img src="assets/mi_board.svg" alt="Доска задач"></a>
+        <a href="calendar.html" class="nav-item"><img src="assets/mdi_calendar.svg" alt="Календарь"></a>
+        <a href="analytics.html" class="nav-item active"><img src="assets/mdi_chart-line.svg" alt="Статистика"></a>
+    </nav>
+    <div class="profile-nav">
+        <a href="profile.html" class="nav-item"><img src="assets/iconamoon_profile-fill.svg" alt="Профиль"></a>
+    </div>
+</header>
+
+<main class="analytics-container">
+
+    <section class="charts-column">
+
+        <div class="chart-card">
+            <h2 class="section-title">Задачи за неделю</h2>
+            <div class="bar-chart">
+                <div class="bar" style="height: 40%;"><span>ПН</span></div>
+                <div class="bar" style="height: 70%;"><span>ВТ</span></div>
+                <div class="bar" style="height: 100%;"><span>СР</span></div>
+                <div class="bar" style="height: 50%;"><span>ЧТ</span></div>
+                <div class="bar" style="height: 80%;"><span>ПТ</span></div>
+                <div class="bar" style="height: 20%;"><span>СБ</span></div>
+                <div class="bar" style="height: 30%;"><span>ВС</span></div>
+            </div>
+        </div>
+
+        <div class="chart-card">
+            <h2 class="section-title">Трекинг времени (часы)</h2>
+            <div class="horizontal-bar-chart">
+                <div class="h-bar-row">
+                    <span class="h-label">Учеба</span>
+                    <div class="h-bar-track"><div class="h-bar-fill" style="width: 80%;"></div></div>
+                </div>
+                <div class="h-bar-row">
+                    <span class="h-label">Проекты</span>
+                    <div class="h-bar-track"><div class="h-bar-fill" style="width: 50%;"></div></div>
+                </div>
+                <div class="h-bar-row">
+                    <span class="h-label">Отдых</span>
+                    <div class="h-bar-track"><div class="h-bar-fill" style="width: 30%;"></div></div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="report-column">
+        <div class="column">
+            <h2 class="section-title">Отчет за неделю</h2>
+            <div class="task-list">
+                <div class="task-card completed-task">
+                    <span class="check-icon">✓</span> Собрать данные для проекта
+                </div>
+                <div class="task-card completed-task">
+                    <span class="check-icon">✓</span> Отправить письмо
+                </div>
+                <div class="task-card completed-task">
+                    <span class="check-icon">✓</span> Подготовить презентацию
+                </div>
+                <div class="task-card completed-task">
+                    <span class="check-icon">✓</span> Изучить CSS Flexbox
+                </div>
+                <div class="task-card completed-task">
+                    <span class="check-icon">✓</span> Написать SQL-запрос
+                </div>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+</body>
+</html>

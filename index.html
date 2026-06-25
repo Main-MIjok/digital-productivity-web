@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Цифровая продуктивность - Дашборд</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top-bar">
+    <nav class="main-nav">
+        <a href="index.html" class="nav-item active"><img src="assets/material-symbols_dashboard-rounded.svg" alt="Дашборд"></a>
+        <a href="kanban.html" class="nav-item"><img src="assets/mi_board.svg" alt="Доска задач"></a>
+        <a href="calendar.html" class="nav-item"><img src="assets/mdi_calendar.svg" alt="Календарь"></a>
+        <a href="analytics.html" class="nav-item"><img src="assets/mdi_chart-line.svg" alt="Статистика"></a>
+    </nav>
+    <div class="profile-nav">
+        <a href="profile.html" class="nav-item"><img src="assets/iconamoon_profile-fill.svg" alt="Профиль"></a>
+    </div>
+</header>
+
+<main class="dashboard-container">
+
+    <section class="column summary-col">
+        <h2 class="section-title">Сводка за день</h2>
+        <div class="task-list">
+            <label class="task-card"><input type="checkbox"> Сверстать макет</label>
+            <label class="task-card"><input type="checkbox"> Коллоквиум. Физика</label>
+            <label class="task-card"><input type="checkbox"> Прочитать статью</label>
+        </div>
+    </section>
+
+    <section class="column center-col">
+        <h2 class="section-title">Фокус-дня</h2>
+
+        <div class="focus-widget">
+            <h3 class="focus-title">ИДЗ Математика</h3>
+            <span class="focus-tag">#Учеба</span>
+        </div>
+
+        <div class="pomodoro-widget">
+            <div class="pomodoro-buttons">
+                <button class="btn btn-start">Старт</button>
+                <button class="btn btn-reset">Сброс</button>
+            </div>
+            <div class="timer-circle">
+                <span>25 мин.</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="column actions-col">
+        <h2 class="section-title">Быстрые действия</h2>
+        <div class="actions-list">
+            <button class="action-btn">Создать задачу</button>
+            <button class="action-btn">Добавить проект</button>
+            <button class="action-btn">Заметка</button>
+        </div>
+    </section>
+
+</main>
+
+</body>
+</html>
