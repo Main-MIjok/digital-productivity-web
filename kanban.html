@@ -1,10 +1,60 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <title>kanban</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Цифровая продуктивность - Задачи</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+<header class="top-bar">
+    <nav class="main-nav">
+        <a href="index.html" class="nav-item"><img src="assets/material-symbols_dashboard-rounded.svg" alt="Дашборд"></a>
+        <a href="kanban.html" class="nav-item active"><img src="assets/mi_board.svg" alt="Доска задач"></a>
+        <a href="calendar.html" class="nav-item"><img src="assets/mdi_calendar.svg" alt="Календарь"></a>
+        <a href="analytics.html" class="nav-item"><img src="assets/mdi_chart-line.svg" alt="Статистика"></a>
+    </nav>
+    <div class="profile-nav">
+        <a href="profile.html" class="nav-item"><img src="assets/iconamoon_profile-fill.svg" alt="Профиль"></a>
+    </div>
+</header>
+
+<main class="kanban-container">
+
+    <section class="kanban-column">
+        <h2 class="kanban-title">Бэклог</h2>
+        <div class="kanban-cards">
+            <div class="kanban-card">Написать SQL-запрос для БД</div>
+            <div class="kanban-card">Обновить резюме</div>
+            <div class="kanban-card">Подготовить презентацию</div>
+        </div>
+    </section>
+
+    <section class="kanban-column">
+        <h2 class="kanban-title">В работе</h2>
+        <div class="kanban-cards">
+            <div class="kanban-card">Сверстать макет проекта</div>
+            <div class="kanban-card">ИДЗ Математика</div>
+        </div>
+    </section>
+
+    <section class="kanban-column">
+        <h2 class="kanban-title">На паузе</h2>
+        <div class="kanban-cards">
+            <div class="kanban-card">Прочитать статью по Kotlin</div>
+        </div>
+    </section>
+
+    <section class="kanban-column">
+        <h2 class="kanban-title">Готово</h2>
+        <div class="kanban-cards">
+            <div class="kanban-card completed">Собрать данные для отчета</div>
+            <div class="kanban-card completed">Коллоквиум. Физика</div>
+        </div>
+    </section>
+
+</main>
 
 </body>
 </html>
